@@ -13,3 +13,6 @@ A simple and responsive rental landing page built with HTML and Tailwind CSS.
 ## Technologies
 - HTML5
 - Tailwind CSS
+
+## Project Date
+February 2026
