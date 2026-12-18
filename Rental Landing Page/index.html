@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Find Your Next Home</title>
+</head>
+<body class="m-0 overflow-x-hidden">
+
+ <div class="flex flex-col w-full">
+
+    <!--navigation-->
+    <div class="bg-[#F39C12] flex flex-col md:flex-row justify-between py-5 px-5 md:px-8 lg:px-10 items-center gap-5">
+        <div class="md:pl-5">
+            <img src="images/Vector.svg" alt="Logo" class="max-w-[130px]">
+        </div>
+        <div class="flex flex-wrap justify-center gap-2 md:gap-4 text-center">
+            <a href="#home" class="px-3 text-white cursor-pointer hover:text-[#461220]">Home</a>
+            <a href="#testimonials" class="px-3 text-white cursor-pointer hover:text-[#461220]">Testimonials</a>
+            <a href="#services" class="px-3 text-white cursor-pointer hover:text-[#461220]">Services</a>
+        </div>
+        <div class="flex justify-center flex-row gap-2">
+            <button type="button" class="border-2 border-[#461220] rounded-lg px-4 py-2 text-center text-white font-bold cursor-pointer hover:bg-[#461220] transition-colors">Sign in</button>
+            <button type="button" class="border-2 border-[#461220] rounded-lg px-4 py-2 text-center text-white font-bold cursor-pointer hover:bg-[#461220] transition-colors">Log in</button>
+        </div>
+    </div>
+
+    <!--first box(yellow)-->
+    <div id="home" class="bg-[url('images/Rectangle.svg')] bg-center bg-cover px-5 sm:px-10 lg:px-20 py-16 md:py-20 min-h-[360px] md:min-h-[449px] flex flex-col justify-center items-center">
+        <div class="max-w-5xl mx-auto my-5">
+            <div class="text-2xl sm:text-3xl text-white text-center font-bold my-5">Your Next Home is Just a Click Away</div>
+            <p class="text-white my-5 text-center text-base sm:text-lg md:text-[22px] leading-relaxed">Explore a wide range of verified homes and apartments, connect with trusted landlords,<br class="hidden md:block">
+            and find the perfect place—all in just a few clicks. Renting has never been this easy!</p>
+        </div>
+        <div class="w-full max-w-4xl flex flex-col sm:flex-row justify-center gap-4 sm:gap-6">
+            <button type="button" class="w-full sm:w-1/2 border-2 border-[#461220] rounded-lg text-center font-bold text-white hover:bg-[#461220] p-4 cursor-pointer transition-colors">Find your perfect home</button>
+            <button type="button" class="w-full sm:w-1/2 border-2 border-[#461220] rounded-lg text-center font-bold text-white hover:bg-[#461220] p-4 cursor-pointer transition-colors">List your property</button>
+        </div>
+    </div>
+
+    <!--second box-->
+    <div id="services" class="pt-10 px-5 sm:px-8 lg:px-10">
+        <div id="rentals" class="font-bold text-center text-3xl text-[#461220] p-5">Popular Rentals</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center max-w-6xl mx-auto">
+            <!--first card-->
+            <div class="w-full max-w-[380px] overflow-hidden rounded-3xl shadow-xl/15">
+                <img src="images/Rectangle 15 (1).svg" alt="Rental property in Paris" class="w-full h-56 sm:h-60 object-cover">
+                <div class="mx-3 my-3">
+                    <div class="font-bold flex justify-between items-center gap-2">Paris, France
+                        <img src="images/div.cs_rating.svg" alt="Rating" class="shrink-0">
+                    </div>
+                    <div class="text-[#A67B5B] mt-2">
+                        <div class="flex justify-between gap-2"><span>Landlord Messi</span><span>$120 / night</span></div>
+                        <div class="flex flex-wrap justify-center gap-3 mt-5 mb-2">
+                            <button type="button" class="px-5 py-3 font-bold border border-[#F39C12] text-[#F39C12] rounded-lg hover:bg-[#F39C12] hover:text-white cursor-pointer transition-colors">View Details</button>
+                            <button type="button" class="px-5 py-3 font-bold border border-[#F39C12] text-[#F39C12] rounded-lg hover:bg-[#F39C12] hover:text-white cursor-pointer transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--second card-->
+            <div class="w-full max-w-[380px] overflow-hidden rounded-3xl shadow-xl/15">
+                <img src="images/Rectangle 15 (2).svg" alt="Rental property" class="w-full h-56 sm:h-60 object-cover">
+                <div class="mx-3 my-3">
+                    <div class="font-bold flex justify-between items-center gap-2">Paris, France
+                        <img src="images/div.cs_rating.svg" alt="Rating" class="shrink-0">
+                    </div>
+                    <div class="text-[#A67B5B] mt-2">
+                        <div class="flex justify-between gap-2"><span>Landlord Messi</span><span>$120 / night</span></div>
+                        <div class="flex flex-wrap justify-center gap-3 mt-5 mb-2">
+                            <button type="button" class="px-5 py-3 font-bold border border-[#F39C12] text-[#F39C12] rounded-lg hover:bg-[#F39C12] hover:text-white cursor-pointer transition-colors">View Details</button>
+                            <button type="button" class="px-5 py-3 font-bold border border-[#F39C12] text-[#F39C12] rounded-lg hover:bg-[#F39C12] hover:text-white cursor-pointer transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--third card-->
+            <div class="w-full max-w-[380px] overflow-hidden rounded-3xl shadow-xl/15 sm:col-span-2 lg:col-span-1">
+                <img src="images/Rectangle 15.svg" alt="Rental property" class="w-full h-56 sm:h-60 object-cover">
+                <div class="mx-3 my-3">
+                    <div class="font-bold flex justify-between items-center gap-2">Paris, France
+                        <img src="images/div.cs_rating.svg" alt="Rating" class="shrink-0">
+                    </div>
+                    <div class="text-[#A67B5B] mt-2">
+                        <div class="flex justify-between gap-2"><span>Landlord Messi</span><span>$120 / night</span></div>
+                        <div class="flex flex-wrap justify-center gap-3 mt-5 mb-2">
+                            <button type="button" class="px-5 py-3 font-bold border border-[#F39C12] text-[#F39C12] rounded-lg hover:bg-[#F39C12] hover:text-white cursor-pointer transition-colors">View Details</button>
+                            <button type="button" class="px-5 py-3 font-bold border border-[#F39C12] text-[#F39C12] rounded-lg hover:bg-[#F39C12] hover:text-white cursor-pointer transition-colors">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--third box(beige)-->
+    <div id="howItWorks" class="bg-[#F5E6CC] mt-16 md:mt-20 px-5 sm:px-8 py-8">
+        <div class="font-bold text-center text-3xl text-[#461220] p-5">How it works?</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-6xl mx-auto p-2 sm:p-5">
+            <div class="bg-white p-5 rounded-2xl">
+                <p class="text-[#F39C12] font-semibold">1. Pick a few places</p>
+                <p class="leading-6">Explore hundreds of high-quality rooms, studios, and apartments. Save favorites. Get alerts. Finding your dream home could not be easier.</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl">
+                <p class="text-[#F39C12] font-semibold">2. Message the landlord</p>
+                <p class="leading-6">Enjoy an online, private space for all conversations with the landlord. Ask questions, share information, and see how well you both match.</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl">
+                <p class="text-[#F39C12] font-semibold">3. Send a booking request</p>
+                <p class="leading-6">Like a place and want to call it home? Send the landlord a booking request. You'll know if it's accepted or not within 48 hours.</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl">
+                <p class="text-[#F39C12] font-semibold">4. Pay, and it's yours</p>
+                <p class="leading-6">Pay the first month's rent to confirm your booking. Congratulations, you found your next home. We'll protect your money until you've moved in and checked the place out.</p>
+            </div>
+        </div>
+    </div>
+
+    <!--forth box-->
+    <div id="property" class="w-full py-10 flex flex-col">
+        <div class="font-bold text-center text-3xl text-[#461220] p-5">List Your Property</div>
+        <div class="flex flex-col lg:flex-row px-5 sm:px-8 lg:px-10 gap-8 lg:gap-12 items-center justify-between max-w-7xl mx-auto w-full">
+            <div class="p-2 sm:p-5 w-full lg:w-1/2">
+                <p class="text-[#F39C12] font-semibold text-2xl sm:text-[28px]">Find the Perfect Tenant For Your House Fast &amp; Hassle-Free!</p>
+                <p class="text-[#A67B5B] mt-3">Join thousands of property owners who find reliable tenants effortlessly. List your property in just a few steps and start renting today!</p>
+                <p class="font-semibold text-[#461220] text-xl sm:text-[22px] px-4 sm:px-8 mt-5">Free &amp; Easy Listing</p>
+                <p class="text-[#A67B5B] px-4 sm:px-8 pb-3">Join thousands of property owners who find reliable tenants effortlessly. List your property in just a few steps and start renting today!</p>
+                <p class="font-semibold text-[#461220] text-xl sm:text-[22px] px-4 sm:px-8">Reach Verified Renters</p>
+                <p class="text-[#A67B5B] px-4 sm:px-8 pb-3">Join thousands of property owners who find reliable tenants effortlessly. List your property in just a few steps and start renting today!</p>
+                <p class="font-semibold text-[#461220] text-xl sm:text-[22px] px-4 sm:px-8">Secure Messaging &amp; Booking</p>
+                <p class="text-[#A67B5B] px-4 sm:px-8 pb-3">Join thousands of property owners who find reliable tenants effortlessly. List your property in just a few steps and start renting today!</p>
+                <div class="px-4 sm:px-8 mt-3">
+                    <button type="button" class="px-8 py-3 font-bold border border-[#F39C12] text-[#F39C12] rounded-lg hover:text-white hover:bg-[#F39C12] cursor-pointer transition-colors">List Your Property Now</button>
+                </div>
+            </div>
+            <div class="w-full lg:w-1/2 flex justify-center">
+                <img src="images/Rectangle 23.svg" alt="Property listing illustration" class="w-full max-w-[550px] h-auto object-contain">
+            </div>
+        </div>
+    </div>
+
+    <!--fifth box-->
+    <div id="faq" class="flex flex-col p-5 sm:p-8 lg:px-10 bg-[#F5E6CC] gap-6 sm:gap-8">
+        <div class="font-bold text-center text-3xl text-[#461220] p-5">FAQ</div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-6xl mx-auto w-full">
+            <div class="bg-white p-4 rounded-2xl text-black flex items-center justify-between gap-4">
+                <span class="text-[#461220] font-semibold">Who can apply to join the incubator?</span>
+                <img src="images/Frame 51.svg" alt="Expand answer" class="shrink-0">
+            </div>
+            <div class="bg-white p-4 rounded-2xl text-black flex items-center justify-between gap-4">
+                <span class="text-[#461220] font-semibold">How long does the incubation program last?</span>
+                <img src="images/Frame 51.svg" alt="Expand answer" class="shrink-0">
+            </div>
+            <div class="bg-white p-4 rounded-2xl text-black flex items-center justify-between gap-4">
+                <span class="text-[#461220] font-semibold">Do you provide funding for startups?</span>
+                <img src="images/Frame 51.svg" alt="Expand answer" class="shrink-0">
+            </div>
+            <div class="bg-white p-4 rounded-2xl text-black flex items-center justify-between gap-4">
+                <span class="text-[#461220] font-semibold">How can I apply to join?</span>
+                <img src="images/Frame 51.svg" alt="Expand answer" class="shrink-0">
+            </div>
+            <div class="bg-white p-4 rounded-2xl text-black flex items-center justify-between gap-4">
+                <span class="text-[#461220] font-semibold">Can I contact the landlord before booking?</span>
+                <img src="images/Frame 51.svg" alt="Expand answer" class="shrink-0">
+            </div>
+            <div class="bg-white p-4 rounded-2xl text-black flex items-center justify-between gap-4">
+                <span class="text-[#461220] font-semibold">What payment methods are accepted?</span>
+                <img src="images/Frame 51.svg" alt="Expand answer" class="shrink-0">
+            </div>
+        </div>
+    </div>
+
+    <!--sixth box-->
+    <div id="footer" class="bg-[#461220] flex flex-col md:flex-row justify-around gap-8 md:gap-10 py-8 px-6 sm:px-10 text-center md:text-left">
+        <div class="max-w-xs mx-auto md:mx-0">
+            <p class="text-[40px] text-white">Logo</p>
+            <p class="text-[#F5E6CC]">Find your dream home easily with our trusted rental platform</p>
+            <button type="button" class="px-5 py-3 my-2 min-h-[44px] w-full text-center font-bold border border-[#F39C12] text-[#F39C12] rounded-lg hover:bg-[#F39C12] hover:text-white cursor-pointer transition-colors">Find Your Home</button>
+            <button type="button" class="px-5 py-3 min-h-[44px] w-full text-center font-bold border border-[#F39C12] text-[#F39C12] rounded-lg hover:bg-[#F39C12] hover:text-white cursor-pointer transition-colors">List Your Property</button>
+        </div>
+        <div>
+            <p class="font-bold text-[22px] text-white mb-2">Essential Links</p>
+            <a href="#rentals" class="block text-[#F5E6CC] hover:text-[#F39C12] cursor-pointer">Popular Rentals</a>
+            <a href="#howItWorks" class="block text-[#F5E6CC] hover:text-[#F39C12] cursor-pointer">How it works?</a>
+            <a href="#services" class="block text-[#F5E6CC] hover:text-[#F39C12] cursor-pointer">Services</a>
+            <a href="#testimonials" class="block text-[#F5E6CC] hover:text-[#F39C12] cursor-pointer">Testimonials</a>
+            <a href="#property" class="block text-[#F5E6CC] hover:text-[#F39C12] cursor-pointer">List Your Property</a>
+            <a href="#faq" class="block text-[#F5E6CC] hover:text-[#F39C12] cursor-pointer">FAQ</a>
+        </div>
+        <div>
+            <p class="font-bold text-[22px] text-white mb-2">Legal &amp; Policies</p>
+            <a href="#" class="block text-[#F5E6CC] hover:text-[#F39C12] cursor-pointer">Privacy Policy</a>
+            <a href="#" class="block text-[#F5E6CC] hover:text-[#F39C12] cursor-pointer">Terms of Service</a>
+        </div>
+        <div>
+            <p class="font-bold text-[22px] text-white mb-2">Contact Information</p>
+            <p><span class="font-bold text-white">Location:</span> <span class="text-[#F5E6CC]">123 Main Street, City, Country</span></p>
+            <p><span class="font-bold text-white">Email:</span> <span class="text-[#F5E6CC]">contact@yourwebsite.com</span></p>
+            <p><span class="font-bold text-white">Phone:</span> <span class="text-[#F5E6CC]">+123 456 7890</span></p>
+        </div>
+    </div>
+
+ </div>
+</body>
+</html>
